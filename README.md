@@ -101,6 +101,10 @@ After that you should run `./gradlew publishToMavenLocal` this will deploy plugi
 
 ## Changelog
 
+## 0.16.2
+* Support Gradle 9: `beekeeper-quarkus-plugin` configures the Java version through `JavaPluginExtension`
+  instead of the `Convention` API removed in Gradle 9.
+
 ## 0.16.1
 * Bump cycloneDX plugin to `2.1.0`
 
