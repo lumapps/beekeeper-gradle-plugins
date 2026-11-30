@@ -4,7 +4,7 @@ package io.beekeeper.gradle.quarkus;
 import org.gradle.api.JavaVersion;
 import org.gradle.api.Plugin;
 import org.gradle.api.Project;
-import org.gradle.api.plugins.JavaPluginConvention;
+import org.gradle.api.plugins.JavaPluginExtension;
 import org.gradle.api.tasks.compile.JavaCompile;
 import org.gradle.api.tasks.testing.Test;
 
@@ -52,7 +52,7 @@ public class QuarkusPlugin implements Plugin<Project> {
             );
         }
 
-        JavaPluginConvention java = project.getConvention().getPlugin(JavaPluginConvention.class);
+        JavaPluginExtension java = project.getExtensions().getByType(JavaPluginExtension.class);
         if (extension.java11) {
             java.setSourceCompatibility(JavaVersion.VERSION_11);
             java.setTargetCompatibility(JavaVersion.VERSION_11);
