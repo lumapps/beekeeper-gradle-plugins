@@ -1,6 +1,6 @@
 package io.beekeeper.gradle.security;
 
-import org.cyclonedx.gradle.CycloneDxPlugin;
+import org.cyclonedx.gradle.CyclonedxPlugin;
 import org.gradle.api.Plugin;
 import org.gradle.api.Project;
 
@@ -10,7 +10,7 @@ public class BeekeeperCycloneDxPlugin implements Plugin<Project> {
 
     @Override
     public void apply(Project project) {
-        project.getPluginManager().apply(CycloneDxPlugin.class);
+        project.getPluginManager().apply(CyclonedxPlugin.class);
     }
 
 }
