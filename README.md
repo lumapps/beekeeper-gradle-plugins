@@ -101,6 +101,10 @@ After that you should run `./gradlew publishToMavenLocal` this will deploy plugi
 
 ## Changelog
 
+## 0.16.4
+* `cyclonedxBom` writes `bom.json` / `bom.xml` to `build/reports` again, where CI expects them
+  (cycloneDX 3.x defaults to `build/reports/cyclonedx`).
+
 ## 0.16.3
 * Bump cycloneDX plugin to `3.6.1` for Gradle 9 compatibility. Projects that configure the `cyclonedxBom`
   task directly may need to adjust to the cycloneDX 3.x configuration changes.
