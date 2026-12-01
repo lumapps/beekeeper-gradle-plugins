@@ -101,6 +101,10 @@ After that you should run `./gradlew publishToMavenLocal` this will deploy plugi
 
 ## Changelog
 
+## 0.16.3
+* Bump cycloneDX plugin to `3.6.1` for Gradle 9 compatibility. Projects that configure the `cyclonedxBom`
+  task directly may need to adjust to the cycloneDX 3.x configuration changes.
+
 ## 0.16.2
 * Support Gradle 9: `beekeeper-quarkus-plugin` configures the Java version through `JavaPluginExtension`
   instead of the `Convention` API removed in Gradle 9.
